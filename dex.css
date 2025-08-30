@@ -1,0 +1,41 @@
+body{
+background-image: linear-gradient(45deg, rgb(26, 24, 24), cadetblue );
+}
+.fundo{
+background-image: linear-gradient(45deg, rgb(26, 24, 24), cadetblue );
+margin: 80px;
+}
+img{
+    width: 150px;
+    height: 150px;
+}
+.botao{
+    width: 200px;
+    height: 200px;
+}
+.menu{ 
+    overflow: hidden;
+    background-color: cadetblue;
+}
+
+.menu a{
+    float: left;
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}
+.menu a.active {
+  background-color: #2196F3;
+  color: white;
+}
+.menu input[type=text] {
+  float: right;
+  padding: 6px;
+  border: none;
+  margin-top: 8px;
+  margin-right: 16px;
+  font-size: 17px;
+}
